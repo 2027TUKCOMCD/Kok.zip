@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badminton-server"
+version = "0.0.0"
+description = "분석 서버: 영상 수신, API, 카드 전송"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170,<1",
+    "uvicorn>=0.58,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

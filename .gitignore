@@ -1,0 +1,89 @@
+# ===== 비밀번호, 키, 인증서 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+.aws/
+
+# ===== 영상 (팀 공유 드라이브에 보관) =====
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.h264
+
+# ===== 모델 가중치 (스크립트로 내려받기) =====
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.safetensors
+*.weights
+
+# ===== 프레임별 인식 결과 =====
+# 시험에 쓰는 작은 예시는 tests/fixtures/ 아래에 두면 올라갑니다.
+*.npz
+*.npy
+!**/tests/fixtures/**/*.npz
+!**/tests/fixtures/**/*.npy
+
+# ===== 저장소 맨 위의 데이터, 모델, 결과 폴더 =====
+/data/
+/models/
+/outputs/
+/runs/
+
+# ===== 데이터베이스 =====
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# ===== 웹 (Node.js, React) =====
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ===== 로그, 임시 파일 =====
+*.log
+*.tmp
+*.bak
+
+# ===== 운영체제, 편집기 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ===== 개인 설정 =====
+CLAUDE.local.md
+.claude/settings.local.json

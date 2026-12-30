@@ -1,0 +1,10 @@
+# 저장소 전체의 시험과 코드 검사 설정. 설치할 패키지는 폴더마다 있는 pyproject.toml에 있다.
+[tool.pytest.ini_options]
+# 시험 파일 이름은 폴더가 달라도 겹치지 않게 짓는다 (예: test_engine_config.py).
+testpaths = ["engine/tests", "vision/tests", "server/tests", "tools/tests"]
+
+[tool.ruff]
+extend-exclude = ["*.md"]  # 설계 문서 안의 예시 코드는 고치지 않는다
+line-length = 100
+target-version = "py312"
+src = ["engine/src", "vision/src", "server/src", "tools/src"]
