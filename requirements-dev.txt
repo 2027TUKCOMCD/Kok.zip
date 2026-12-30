@@ -1,0 +1,9 @@
+# 저장소 맨 위에서 설치한다: python -m pip install -r requirements-dev.txt
+-e ./engine
+-e ./vision
+-e ./server
+-e ./tools
+
+pytest>=9,<10
+ruff>=0.17,<0.18
+httpx2>=2,<3  # 서버 시험(TestClient)에 필요
